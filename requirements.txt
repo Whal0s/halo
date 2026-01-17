@@ -1,0 +1,14 @@
+# Core training
+torch
+torchvision
+
+# Data / metrics / visualization
+numpy
+opencv-python
+pycocotools
+tqdm
+matplotlib
+pillow
+certifi
+
+
